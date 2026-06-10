@@ -50,9 +50,43 @@
           </svg>
           <span class="cart-badge" id="cart-badge-count" style="display: none;">0</span>
         </button>
+        <!-- Hamburger button — mobile only -->
+        <button class="nav-hamburger-btn" id="nav-hamburger-btn" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
   </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <a href="#" class="logo nav-tab" data-view="home">
+          <svg style="width:24px; height:24px; fill:var(--clr-primary);" viewBox="0 0 24 24">
+            <path d="M17,8C8,10 5.9,16.17 5.18,20.34C5.12,20.7 5.4,21 5.76,21H6.72C10.64,21 16.12,18.64 18.91,14.22C21.58,10 20,4 20,4C20,4 18,7.78 17,8M6.06,11.2C7.38,8.23 10,6 12,5C10.7,7.27 10,10 10.3,12C9,12.3 7,13.7 6.4,14.6C6.4,14 6.2,12.4 6.06,11.2Z"/>
+          </svg>
+          <span>Samu Microgreens</span>
+        </a>
+        <button class="mobile-nav-close-btn" id="mobile-nav-close-btn" aria-label="Close navigation menu">
+          <svg style="width:18px; height:18px;" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-links">
+        <li><a href="#" class="nav-tab active" data-view="home">Home</a></li>
+        <li><a href="#" class="nav-tab" data-view="shop">Shop</a></li>
+        <li><a href="#" class="nav-tab" data-view="about">About Us</a></li>
+        <li><a href="#" class="nav-tab" data-view="contact">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-cta-area">
+        <a href="#" class="btn btn-primary shop-category-trigger" data-category="all">Purchase Superfoods</a>
+      </div>
+    </div>
+  </div>
 
   <!-- ==========================================================================
        2. HERO SECTION

@@ -982,8 +982,8 @@ function switchView(viewName, targetCategory = 'all') {
     });
   }
 
-  // Update navbar links active class
-  const navLinks = document.querySelectorAll('.nav-links .nav-tab');
+  // Update active class on both desktop and mobile nav links
+  const navLinks = document.querySelectorAll('.nav-links .nav-tab, .mobile-nav-links .nav-tab');
   navLinks.forEach(link => {
     if (link.getAttribute('data-view') === viewName) {
       link.classList.add('active');
@@ -1110,6 +1110,34 @@ document.addEventListener("DOMContentLoaded", () => {
       updateCartQty(pid, action);
     }
   });
+
+  // Mobile hamburger navigation
+  const hamburgerBtn = document.getElementById("nav-hamburger-btn");
+  const mobileNavOverlay = document.getElementById("mobile-nav-overlay");
+  const mobileNavCloseBtn = document.getElementById("mobile-nav-close-btn");
+
+  function openMobileNav() {
+    hamburgerBtn.classList.add("open");
+    mobileNavOverlay.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeMobileNav() {
+    hamburgerBtn.classList.remove("open");
+    mobileNavOverlay.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  hamburgerBtn.addEventListener("click", openMobileNav);
+  mobileNavCloseBtn.addEventListener("click", closeMobileNav);
+
+  mobileNavOverlay.addEventListener("click", (e) => {
+    if (e.target === mobileNavOverlay) closeMobileNav();
+  });
+
+  document.querySelector(".mobile-nav-links").addEventListener("click", closeMobileNav);
+  document.querySelector(".mobile-nav-cta-area").addEventListener("click", closeMobileNav);
+  document.querySelector(".mobile-nav-header .logo").addEventListener("click", closeMobileNav);
 
   // Set default view on load
   switchView("home");
