@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Samu Microgreens | Premium High-End Organic Superfoods & Cosmetics</title>
+  <meta name="description" content="Discover Samu Microgreens: High-end organic sprouted foods, pure fresh microgreens, raw cosmetics, and artisanal snacks. Formulated for luxury wellness and holistic health.">
+  <meta name="keywords" content="organic wellness, fresh microgreens, dried superfood powders, natural cosmetics, high-end organic, local franchise delivery">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css?v=15">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       1. PERSISTENT FLOATING NAVIGATION BAR
+       ========================================================================== -->
+  <header class="header-nav" id="main-nav">
+    <div class="container nav-container">
+      <a href="#" class="logo nav-tab" id="logo-link" data-view="home">
+        <!-- Elegant Botanical Leaf Icon -->
+        <svg style="width:26px; height:26px;" viewBox="0 0 24 24">
+          <path d="M17,8C8,10 5.9,16.17 5.18,20.34C5.12,20.7 5.4,21 5.76,21H6.72C10.64,21 16.12,18.64 18.91,14.22C21.58,10 20,4 20,4C20,4 18,7.78 17,8M6.06,11.2C7.38,8.23 10,6 12,5C10.7,7.27 10,10 10.3,12C9,12.3 7,13.7 6.4,14.6C6.4,14 6.2,12.4 6.06,11.2Z"/>
+        </svg>
+        <span class="text-gradient">Samu Microgreens</span>
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#" class="nav-tab active" data-view="home">Home</a></li>
+          <li><a href="#" class="nav-tab" data-view="shop">Shop</a></li>
+          <li><a href="#" class="nav-tab" data-view="about">About Us</a></li>
+          <li><a href="#" class="nav-tab" data-view="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Account/Profile Icon (V2) -->
+        <button class="nav-icon-btn" aria-label="My Account" onclick="alert('Profile Portal - Under Maintenance');">
+          <svg style="width:24px; height:24px;" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M12,4A4,4 0 0,1 16,8A4,4 0 0,1 12,12A4,4 0 0,1 8,8A4,4 0 0,1 12,4M12,14C16.42,14 20,15.79 20,18V20H4V18C4,15.79 7.58,14 12,14Z"/>
+          </svg>
+        </button>
+        <!-- Shopping Cart Icon with dynamic badge -->
+        <button class="nav-icon-btn" id="nav-cart-btn" aria-label="Open shopping cart">
+          <svg style="width:24px; height:24px;" viewBox="0 0 24 24">
+            <path fill="currentColor" d="M17,18A2,2 0 0,1 19,20A2,2 0 0,1 17,22C15.89,22 15,21.1 15,20C15,18.89 15.89,18 17,18M1,2H4.27L5.21,4H20A1,1 0 0,1 21,5C21,5.17 20.95,5.34 20.88,5.5L17.3,11.97C16.96,12.58 16.3,13 15.55,13H8.1L7.2,14.63L7.17,14.75A0.25,0.25 0 0,0 7.42,15H19V17H7A2,2 0 0,1 5,15C5,14.65 5.09,14.32 5.24,14.04L6.6,11.59L3,4H1V2M7,18A2,2 0 0,1 9,20A2,2 0 0,1 7,22C5.89,22 5,21.1 5,20C5,18.89 5.89,18 7,18M16,11L18.78,6H6.14L8.5,11H16Z"/>
+          </svg>
+          <span class="cart-badge" id="cart-badge-count" style="display: none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       2. HERO SECTION
+       ========================================================================== -->
+  <section class="hero-section view-section active-view" id="hero-section">
+    <div class="hero-video-stage">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero/hero_poster.jpg">
+        <source src="assets/hero/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-video-fade hero-video-fade--top"></div>
+      <div class="hero-video-fade hero-video-fade--bottom"></div>
+      <div class="hero-video-fade hero-video-fade--left"></div>
+      <div class="hero-video-fade hero-video-fade--right"></div>
+    </div>
+    <div class="container">
+      <div class="hero-text-block">
+        <h1>Fresh Greens for a <br><span class="text-terracotta">Healthier</span> Tomorrow</h1>
+        <p class="hero-subtitle">"Experience the purest form of freshness with nutrient-rich microgreens grown with care and harvested at peak vitality. Crisp, vibrant, and packed with flavor."</p>
+        <div class="hero-cta-group">
+          <a href="#" class="btn btn-primary shop-category-trigger" data-category="all">Purchase Superfoods</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       3. PRODUCT STORYTELLING SECTIONS (1 to 5)
+       ========================================================================== -->
+       
+  <!-- Section 1: Fresh Microgreens -->
+  <section id="story-1" class="storytelling-section scroll-reveal-section view-section active-view">
+    <div class="container storytelling-grid">
+      <div class="story-text-pane">
+        <span class="badge badge-organic">Fresh Harvest</span>
+        <h2>Premium Microgreens Harvested Fresh Daily</h2>
+        <p class="story-desc">Harvested at the absolute peak of cellular vitality, our fresh microgreens contain up to 40 times the concentrated vitamins, minerals, and antioxidants compared to matured leaves. Grown in sterile organic matrices, they add crispness, flavor, and clean raw energy to your everyday diet.</p>
+        <ul class="story-features">
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Live wheatgrass trays, radish, cabbage, and broccoli microgreens.</span>
+          </li>
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Hand-delivered daily to maintain peak enzymatic value and crispness.</span>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-outline shop-category-trigger" data-category="fresh_greens" style="padding: 10px 24px;">View Fresh Range</a>
+      </div>
+      
+      <!-- Right Side: Section 1 Video -->
+      <div class="story-visual-pane">
+        <div class="story-video-stage">
+          <video class="story-video" autoplay muted loop playsinline poster="assets/section/section_1/section_1_poster.jpg">
+            <source src="assets/section/section_1/section_1.mp4" type="video/mp4">
+          </video>
+          <div class="story-video-fade story-video-fade--top"></div>
+          <div class="story-video-fade story-video-fade--bottom"></div>
+          <div class="story-video-fade story-video-fade--left"></div>
+          <div class="story-video-fade story-video-fade--right"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Dried Microgreens -->
+  <section id="story-2" class="storytelling-section scroll-reveal-section view-section active-view">
+    <div class="container storytelling-grid">
+      <div class="story-text-pane">
+        <span class="badge badge-organic">Dehydrated Concentrates</span>
+        <h2>Dried Microgreens: Shelf-Stable Superfoods</h2>
+        <p class="story-desc">For active lifestyles, our dried microgreens series preserves raw nutritional counts in convenient powders and flakes. We dry our hand-cut greens at ultra-low temperature ranges to preserve living plant enzymes and intense organic trace minerals.</p>
+        <ul class="story-features">
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Premium wheatgrass powders and dehydrated red amaranth flakes.</span>
+          </li>
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Shipped globally with extended shelf life and no chemical binders.</span>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-outline shop-category-trigger" data-category="dry_greens" style="padding: 10px 24px;">View Dried Range</a>
+      </div>
+      
+      <!-- Alternating visual container -->
+      <div class="story-visual-pane">
+        <div class="story-visual-container framed-media">
+          <img src="assets/dried-microgreens/dried_greens.png" alt="Dried Organic Microgreens Powders">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Snack Products -->
+  <section id="story-3" class="storytelling-section scroll-reveal-section view-section active-view">
+    <div class="container storytelling-grid">
+      <div class="story-text-pane">
+        <span class="badge badge-organic">Healthy Indulgence</span>
+        <h2>Artisanal Sprouted Snack Products</h2>
+        <p class="story-desc">We reformulate snacks using raw sprouted flours and active botanical additions. Our chocolates, muffins, and wheat breads deliver a satisfying crunch and sweet richness while remaining low-glycemic, nourishing, and completely natural.</p>
+        <ul class="story-features">
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>70% dark chocolate with freeze-dried mint greens.</span>
+          </li>
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Muffins & breads baked fresh and delivered locally.</span>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-outline shop-category-trigger" data-category="snacks" style="padding: 10px 24px;">View Snacks</a>
+      </div>
+      
+      <div class="story-visual-pane">
+        <div class="story-visual-container framed-media">
+          <img src="assets/snack-products/snacks.png" alt="High-End Organic Snacks">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Value-Added Food Products -->
+  <section id="story-4" class="storytelling-section scroll-reveal-section view-section active-view">
+    <div class="container storytelling-grid">
+      <div class="story-text-pane">
+        <span class="badge badge-organic">Maternal & Sprouted Wellness</span>
+        <h2>Stone-Ground Sprouted Food Mixes</h2>
+        <p class="story-desc">Unlock dietary wellness with sprouted rice mixes, high-protein dosa batters, and specialized traditional herbal gruel mixes. Formulated under guidance, our Kanji mixes support fertility, maternity, post-pregnancy lactation, and insulin management.</p>
+        <ul class="story-features">
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Specialty Kanji Mix variants matching all maternal cycles.</span>
+          </li>
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Sprouted health mixes and gluten-free chapati flours.</span>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-outline shop-category-trigger" data-category="food" style="padding: 10px 24px;">View Food Mixes</a>
+      </div>
+      
+      <div class="story-visual-pane">
+        <div class="story-visual-container framed-media">
+          <img src="assets/food-products/food.png" alt="Organic Sprouted Food Powders">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Value-Added Cosmetic Products -->
+  <section id="story-5" class="storytelling-section scroll-reveal-section view-section active-view" style="border-bottom:none;">
+    <div class="container storytelling-grid">
+      <div class="story-text-pane">
+        <span class="badge badge-organic">Bio-Active Skin Nutrition</span>
+        <h2>Bio-Active Botanical Wellness & Cosmetics</h2>
+        <p class="story-desc">Nourish your skin cells with high-potency microgreens cosmetics. Free from petrochemicals, parabens, and synthetic fragrances, our soap blocks, hydrating serums, lip balms, and face packs are rich in bio-available organic plant skin complexes.</p>
+        <ul class="story-features">
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Antioxidant Face Serums featuring raw red amaranthus shoots.</span>
+          </li>
+          <li>
+            <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C6.47,2 2,6.47 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M10,17L5,12L6.41,10.59L10,14.17L17.59,6.58L19,8L10,17Z"/></svg>
+            <span>Soothing lavender baby soaps and organic beetroot lip tints.</span>
+          </li>
+        </ul>
+        <a href="#" class="btn btn-outline shop-category-trigger" data-category="cosmetics" style="padding: 10px 24px;">View Cosmetics</a>
+      </div>
+      
+      <div class="story-visual-pane">
+        <div class="story-visual-container framed-media">
+          <img src="assets/cosmetic-products/cosmetics.png" alt="Organic Microgreens Cosmetics">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       4. EXPERIENCE ZONE HEADER (TRANSITION)
+       ========================================================================== -->
+  <div class="experience-zone-divider view-section" id="experience-zone-divider">
+    <div class="container">
+      <h2 class="serif-font">Experience The Organic Marketplace</h2>
+      <p style="opacity: 0.8; font-size: 15px; font-weight: 500; font-family: var(--font-primary);">Order all dry superfood products nationally, or validate your location for same-day local farm delivery.</p>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       5. THE MARKETPLACE CATALOG
+       ========================================================================== -->
+  <section id="marketplace-section" class="marketplace-section view-section">
+    <div class="container">
+      
+      <!-- Category Tabs -->
+      <div class="filter-tabs-wrapper">
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-btn active" role="tab" aria-selected="true" data-category="all">All Products</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="fresh_greens">Fresh Microgreens</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="cosmetics">Cosmetics & Serums</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="food">Sprouted Food Mixes</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="snacks">Healthy Snacks</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="dry_greens">Dried Greens</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-category="seeds">Seeds</button>
+        </div>
+      </div>
+
+      <!-- Products Grid populated dynamically -->
+      <div class="products-grid" id="products-grid">
+        <!-- Javascript mounts product cards here -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Franchise network and checker section removed -->
+
+  <!-- ==========================================================================
+       SLIDE-OUT DRAWER OVERLAY
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay">
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping Cart">
+      
+      <div class="cart-drawer-header">
+        <h3>
+          <svg style="width:20px; height:20px; fill:var(--clr-primary);" viewBox="0 0 24 24"><path d="M17,18A2,2 0 0,1 19,20A2,2 0 0,1 17,22C15.89,22 15,21.1 15,20C15,18.89 15.89,18 17,18M1,2H4.27L5.21,4H20A1,1 0 0,1 21,5C21,5.17 20.95,5.34 20.88,5.5L17.3,11.97C16.96,12.58 16.3,13 15.55,13H8.1L7.2,14.63L7.17,14.75A0.25,0.25 0 0,0 7.42,15H19V17H7A2,2 0 0,1 5,15C5,14.65 5.09,14.32 5.24,14.04L6.6,11.59L3,4H1V2M7,18A2,2 0 0,1 9,20A2,2 0 0,1 7,22C5.89,22 5,21.1 5,20C5,18.89 5.89,18 7,18M16,11L18.78,6H6.14L8.5,11H16Z"/></svg>
+          <span>Your Wellness Basket</span>
+        </h3>
+        <button class="close-drawer-btn" id="close-cart-drawer" aria-label="Close basket drawer">
+          <svg style="width:20px; height:20px;" viewBox="0 0 24 24"><path fill="currentColor" d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z"/></svg>
+        </button>
+      </div>
+
+      <!-- Items rows -->
+      <div class="cart-items-container" id="cart-items-container">
+        <!-- Mounts dynamically -->
+      </div>
+
+      <!-- Summary calculations -->
+      <div class="cart-drawer-footer" id="cart-drawer-footer" style="display: none;">
+        <!-- Mounts dynamically -->
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- ==========================================================================
+       ABOUT US SECTION (Detailed Company Story/Vision/Mission)
+       ========================================================================== -->
+  <section id="about-us-section" class="about-us-section view-section">
+    <div class="container">
+      <div class="about-intro">
+        <span class="badge badge-organic">Samu Story</span>
+        <h2>Nurturing Vitality, Naturally</h2>
+        <p>“We believe in restoring the raw power of living cells to urban lifestyles, crafting natural products directly from seeds at peak vitality.”</p>
+      </div>
+
+      <div class="about-cards-grid">
+        <!-- Company Story Card -->
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg style="width:24px; height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,3C7.58,3 4,4.79 4,7C4,9.21 7.58,11 12,11C16.42,11 20,9.21 20,7C20,4.79 16.42,3 12,3M4,9V12C4,14.21 7.58,16 12,16C16.42,16 20,14.21 20,12V9C20,11.21 16.42,13 12,13C7.58,13 4,11.21 4,9M4,14V17C4,19.21 7.58,21 12,21C16.42,21 20,19.21 20,17V14C20,16.21 16.42,18 12,18C7.58,18 4,16.21 4,14Z"/></svg>
+          </div>
+          <h3>Our Story</h3>
+          <p>Samu Microgreens emerged from a simple realization: nature hides its most powerful defenses in its tiniest leaves. We embarked on a journey to cultivate high-density, organic superfoods and unlock their raw power for daily life, growing sustainably in local coco-peat matrices and dehydrating under low temperatures to preserve living enzymes.</p>
+        </div>
+
+        <!-- Vision Card -->
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg style="width:24px; height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17M12,4.5C7,4.5 2.73,7.61 1,12C2.73,16.39 7,19.5 12,19.5C17,19.5 21.27,16.39 23,12C21.27,7.61 17,4.5 12,4.5Z"/></svg>
+          </div>
+          <h3>Our Vision</h3>
+          <p>We envision a chemical-free future where families nurture wellness naturally. By replacing synthetic food pills and harmful chemicals with live, vibrant microgreen products, we restore balance in global urban diets, pioneering localized organic indoor farming with zero pesticide footprints.</p>
+        </div>
+
+        <!-- Mission Card -->
+        <div class="about-card">
+          <div class="about-card-icon">
+            <svg style="width:24px; height:24px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A8,8 0 0,1 20,12A8,8 0 0,1 12,20A8,8 0 0,1 4,12A8,8 0 0,1 12,4M12,6A6,6 0 0,0 6,12A6,6 0 0,0 12,18A6,6 0 0,0 18,12A6,6 0 0,0 12,6M12,8A4,4 0 0,1 16,12A4,4 0 0,1 12,16A4,4 0 0,1 8,12A4,4 0 0,1 12,8Z"/></svg>
+          </div>
+          <h3>Our Mission</h3>
+          <p>Grow superfoods at maximum purity and maintain a decentralized model that ensures rapid delivery, zero emissions, and healthy communities. We guarantee that what you consume is harvested fresh and delivered at peak vitality.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+  <section id="contact-section" class="contact-section view-section">
+    <div class="container">
+      <div class="contact-intro">
+        <span class="badge badge-organic">Get In Touch</span>
+        <h2>Reach Out to Us</h2>
+        <p>"We love hearing from our community. Whether it's a product inquiry, a bulk order, or just a hello — we're here."</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Contact Info -->
+        <div class="contact-info-pane">
+          <h3>Our Details</h3>
+          <ul class="contact-details-list">
+            <li>
+              <svg style="width:20px; height:20px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,2C15.87,2 19,5.13 19,9C19,14.25 12,22 12,22C12,22 5,14.25 5,9C5,5.13 8.13,2 12,2M12,6.5A2.5,2.5 0 0,0 9.5,9A2.5,2.5 0 0,0 12,11.5A2.5,2.5 0 0,0 14.5,9A2.5,2.5 0 0,0 12,6.5Z"/></svg>
+              <div>
+                <strong>Headquarters</strong>
+                <span>24B, Avinashi Road, Peelamedu<br>Coimbatore – 641004, Tamil Nadu</span>
+              </div>
+            </li>
+            <li>
+              <svg style="width:20px; height:20px;" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+              <div>
+                <strong>Phone</strong>
+                <span>+91 94412 54321</span>
+              </div>
+            </li>
+            <li>
+              <svg style="width:20px; height:20px;" viewBox="0 0 24 24"><path fill="currentColor" d="M20,8L12,13L4,8V6L12,11L20,6M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4Z"/></svg>
+              <div>
+                <strong>Email</strong>
+                <span>hello@samumicrogreens.com</span>
+              </div>
+            </li>
+            <li>
+              <svg style="width:20px; height:20px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22C6.47,22 2,17.5 2,12A10,10 0 0,1 12,2M12.5,7V12.25L17,14.92L16.25,16.15L11,13V7H12.5Z"/></svg>
+              <div>
+                <strong>Business Hours</strong>
+                <span>Monday – Saturday<br>8:00 AM – 7:00 PM IST</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-pane">
+          <h3>Send a Message</h3>
+          <form class="contact-form" onsubmit="handleContactSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" placeholder="Product inquiry, bulk order, partnership…" required>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" placeholder="Write your message here…" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DEDICATED NEWSLETTER SECTION
+       ========================================================================== -->
+  <section id="newsletter-section" class="newsletter-section view-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <span class="badge badge-organic">Wellness Updates</span>
+        <h3>Join the Samu Newsletter</h3>
+        <p>Subscribe to receive weekly guides on microgreens superfood recipes, natural cosmetics routines, and exclusive harvesting updates from our urban farm.</p>
+        <form class="newsletter-large-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Your Email Address" required aria-label="Email field for newsletter">
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast Popups Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ==========================================================================
+       7. PERSISTENT FOOTER
+       ========================================================================== -->
+  <footer class="footer-section">
+    <div class="container">
+      <div class="footer-top-grid">
+        
+        <!-- Brand Info -->
+        <div class="footer-brand">
+          <h4 class="serif-font" style="font-size:24px; font-weight:700;">
+            <svg style="width:22px; height:22px; fill:var(--clr-primary);" viewBox="0 0 24 24"><path d="M17,8C8,10 5.9,16.17 5.18,20.34C5.12,20.7 5.4,21 5.76,21H6.72C10.64,21 16.12,18.64 18.91,14.22C21.58,10 20,4 20,4C20,4 18,7.78 17,8M6.06,11.2C7.38,8.23 10,6 12,5C10.7,7.27 10,10 10.3,12C9,12.3 7,13.7 6.4,14.6C6.4,14 6.2,12.4 6.06,11.2Z"/></svg>
+            <span>Samu Microgreens</span>
+          </h4>
+          <p>We breed and harvest biological wellness foods, sprouted flours, low-glycemic snacks, and active skin cosmetics to restore natural vitality to urban living.</p>
+          <div class="footer-social-links">
+            <a href="#" class="social-icon-btn" aria-label="Facebook">
+              <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A9.999 9.999 0 0,0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Instagram">
+              <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path fill="currentColor" d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4A3.6,3.6 0 0,0 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6A3.6,3.6 0 0,0 16.4,4H7.6M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5Z"/></svg>
+            </a>
+            <a href="#" class="social-icon-btn" aria-label="Twitter">
+              <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Directory -->
+        <div class="footer-col">
+          <h5>Directory Links</h5>
+          <ul>
+            <li><a href="#" class="nav-tab" data-view="home">Home Portal</a></li>
+            <li><a href="#" class="nav-tab" data-view="shop">Active Shop</a></li>
+            <li><a href="#" class="nav-tab" data-view="about">About Us Details</a></li>
+            <li><a href="#" class="nav-tab" data-view="contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Contact -->
+        <div class="footer-col" style="grid-column: span 2;">
+          <h5>Direct Contact Details</h5>
+          <ul class="footer-contact-info">
+            <li>
+              <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M12,2C15.87,2 19,5.13 19,9C19,14.25 12,22 12,22C12,22 5,14.25 5,9C5,5.13 8.13,2 12,2M12,6.5A2.5,2.5 0 0,0 9.5,9A2.5,2.5 0 0,0 12,11.5A2.5,2.5 0 0,0 14.5,9A2.5,2.5 0 0,0 12,6.5Z"/></svg>
+              <span>HQ: 24B, Avinashi Road, Peelamedu, Coimbatore - 641004 (Serving Coimbatore, Chennai, Bangalore, Madurai, Trichy and nationwide)</span>
+            </li>
+            <li>
+              <svg style="width:16px; height:16px;" viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+              <span>+91 94412 54321</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Samu Microgreens Private Limited. All rights reserved.</span>
+        <span>High-End Organic Wellness Brand Portal V2</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Code Scripts -->
+  <script src="app.js?v=2"></script>
+</body>
+</html>

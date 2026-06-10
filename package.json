@@ -1,0 +1,8 @@
+{
+  "name": "samu-microgreens",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "npx serve . -p 3000 --no-clipboard && open http://localhost:3000"
+  }
+}
